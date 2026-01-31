@@ -55,7 +55,7 @@ export const COUNSELING_LESSON: Lesson = {
             text: 'Depresión tras el nido vacío.',
             icon: 'CloudRain',
             longContent: 'Su depresión fue una "zona de seguridad": si no tomo decisiones, no fracaso; si no fracaso, no soy rechazada. Usó su síntoma para evitar la agonía de sentirse inútil.',
-            image: 'https://www.conclusion.com.ar/wp-content/uploads/2025/08/Ansiedad-y-depresion-argentino.jpg'
+            image: 'https://www.psicologosencostarica.com/wp-content/uploads/2024/08/caucasian-sad-woman-sitting-at-the-sofa-with-depression-e1722908683859-930x620.jpg'
           }
         ]
       }
